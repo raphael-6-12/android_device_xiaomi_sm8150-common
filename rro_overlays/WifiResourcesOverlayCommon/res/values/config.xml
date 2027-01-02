@@ -95,6 +95,10 @@
          falls below this value (default 55). -->
     <integer translatable="false" name="config_wifiLowConnectedScoreThresholdToTriggerScanForMbb">70</integer>
 
+    <!-- The score is counted from this limit. ROMs use -80 or -90, set it here so
+         that the threshold above means about -70 dBm on all of them. -->
+    <integer translatable="false" name="config_wifi_framework_wifi_score_bad_rssi_threshold_5GHz">-90</integer>
+
     <!-- Allow make-before-break network switching. The low score scan above is
          skipped without it. -->
     <bool translatable="false" name="config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled">true</bool>
