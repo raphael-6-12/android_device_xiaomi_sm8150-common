@@ -398,6 +398,7 @@ parallel_restorecon_dir /sys/devices/platform/soc
 /sys/class/leds/blue     trigger      0640    system    system
 
 # NPU device
+/dev/ntsync              0666   root       root
 /dev/msm_npu             0644   system     system
 
 # USB role switch

@@ -86,6 +86,9 @@
 
 # Sensors
 /dev/akm09970                                                                                       u:object_r:hall_device:s0
+
+# NT synchronization primitives (Wine, Proton)
+/dev/ntsync                                                                                         u:object_r:ntsync_device:s0
 /sys/devices/platform/goodix_ts.0/udfps_pressed                                                     u:object_r:vendor_sysfs_sensors:s0
 /sys/devices/platform/goodix_ts.0/udfps_enabled                                                     u:object_r:vendor_sysfs_sensors:s0
 /sys/devices/platform/goodix_ts.0/single_tap_pressed                                                u:object_r:vendor_sysfs_sensors:s0
