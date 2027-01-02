@@ -7,3 +7,6 @@ dontaudit untrusted_app_all bt_firmware_file:dir getattr;
 dontaudit untrusted_app_all bt_firmware_file:filesystem getattr;
 dontaudit untrusted_app_all vendor_sysfs_battery_supply:dir search;
 dontaudit untrusted_app_all vendor_sysfs_soc:file read;
+
+# Windows compatibility apps ship a Wine that synchronizes through NTSYNC
+allow untrusted_app_all ntsync_device:chr_file rw_file_perms;
